@@ -108,7 +108,3 @@
 # target = int(input("Enter element to search: "))
 # print("Position:",Binary_Search(num,target))
 
-
-
-def binary_search(num,key):
-    
