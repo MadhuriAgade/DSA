@@ -44,27 +44,27 @@
 # print(BubbleSort(num))            
 
 
-def BubbleSort(arr):
-    n = len(arr)
-    for i in range (n):
-        swapped = True
-        for j in range(0,n-i-1):
-            if arr[j] > arr[j+1]:
-                arr[j],arr[j+1]=arr[j+1],arr[j]
-                swapped = True
-        if not swapped:
-            break
-    return arr
+# def BubbleSort(arr):
+#     n = len(arr)
+#     for i in range (n):
+#         swapped = True
+#         for j in range(0,n-i-1):
+#             if arr[j] > arr[j+1]:
+#                 arr[j],arr[j+1]=arr[j+1],arr[j]
+#                 swapped = True
+#         if not swapped:
+#             break
+#     return arr
 
-arr = []
-n = int(input("Enter number of elements: "))
+# arr = []
+# n = int(input("Enter number of elements: "))
 
-for i in range(n):
-    num = int(input("Enter element: "))
-    arr.append(num)
-arr = BubbleSort(arr)
+# for i in range(n):
+#     num = int(input("Enter element: "))
+#     arr.append(num)
+# arr = BubbleSort(arr)
 
-print("Sorted Array:",arr)
+# print("Sorted Array:",arr)
 
 
 

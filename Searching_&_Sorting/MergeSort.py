@@ -9,6 +9,7 @@ def mergeSort(arr):
 
 def merge(left,right):
     i = 0
+    
     j = 0
     result = []
     while i < len(left) and j < len(right):

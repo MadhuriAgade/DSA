@@ -75,57 +75,40 @@
 #             high = mid-1
 #     return num
 # num = [1,3,5,7,9]
-# print(Binary(num,5))            
+# print(Binary(num,5))        
+    
+# def Bubble_Sort(num):
+#     for i in range(len(num)):
+#         for j in range(len(num)-i-1):
+#             if num[j] > num[j+1]:
+#                 num[j],num[j+1] = num[j+1],num[j]
+
+# def Binary_Search(num,target):
+#     low = 0
+#     high = len(num)-1
+
+#     while low <= high:
+#         mid = (low+high)//2
+#         if num[mid] == target:
+#             return mid
+#         elif num[mid] < target:
+#             low = mid+1
+#         else:
+#             high = mid-1
+#     return -1
+
+# num = []
+# n = int(input("Enter number of elements: "))
+
+# for i in range(n):
+#     a = int(input("Enter element: "))
+#     num.append(a)
+# Bubble_Sort(num)
+# print("Sorted Array:",num)
+# target = int(input("Enter element to search: "))
+# print("Position:",Binary_Search(num,target))
 
 
 
-def Bubble_Sort(num):
-    for i in range(len(num)):
-        for j in range(len(num)-i-1):
-            if num[j] > num[j+1]:
-                num[j],num[j+1] = num[j+1],num[j]
-
-def Binary_Search(num,target):
-    low = 0
-    high = len(num)-1
-
-    while low <= high:
-        mid = (low+high)//2
-        if num[mid] == target:
-            return mid
-        elif num[mid] < target:
-            low = mid+1
-        else:
-            high = mid-1
-    return -1
-
-num = []
-n = int(input("Enter number of elements: "))
-
-for i in range(n):
-    a = int(input("Enter element: "))
-    num.append(a)
-Bubble_Sort(num)
-print("Sorted Array:",num)
-target = int(input("Enter element to search: "))
-print("Position:",Binary_Search(num,target))
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+def binary_search(num,key):
+    
